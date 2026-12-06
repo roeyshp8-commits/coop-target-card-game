@@ -1,0 +1,9 @@
+[
+  { "id": "redraw",    "name": "Redraw",    "window": "beforeRound", "copies": 1, "effect": "Discard the current event and draw a new one. The preview card stays the same." },
+  { "id": "widen",     "name": "Widen",     "window": "beforeRound", "copies": 2, "effect": "This round's range grows by 1 in each direction. An exact target becomes ±1." },
+  { "id": "announce",  "name": "Announce",  "window": "choosing",    "copies": 2, "effect": "The player using it states the value of their own locked-in card. The game shows it to everyone." },
+  { "id": "callout",   "name": "Call Out",  "window": "choosing",    "copies": 2, "effect": "Choose a player. The game reveals that player's locked-in value to everyone." },
+  { "id": "multiply",  "name": "Multiply",  "window": "afterReveal", "copies": 2, "effect": "Choose two revealed cards. They count as their product instead of their sum." },
+  { "id": "reinforce", "name": "Reinforce", "window": "afterReveal", "copies": 2, "effect": "Choose a player. They may add one more card from their hand to this round's total. That card is also lost." },
+  { "id": "shift",     "name": "Shift 2",   "window": "afterReveal", "copies": 2, "effect": "Choose one revealed card and add or subtract 2 from its value." }
+]

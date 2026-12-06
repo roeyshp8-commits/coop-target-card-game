@@ -1,0 +1,10 @@
+{
+  "baseHand": [1, 1, 2, 2, 3, 3, 5, 5, 10],
+  "threePlayerExtraCard": 3,
+  "playerCounts": {
+    "3": { "rounds": 7, "failureTokens": 2, "specialPoolSize": 4 },
+    "4": { "rounds": 7, "failureTokens": 2, "specialPoolSize": 5 },
+    "5": { "rounds": 7, "failureTokens": 2, "specialPoolSize": 6 },
+    "6": { "rounds": 7, "failureTokens": 2, "specialPoolSize": 7 }
+  }
+}
